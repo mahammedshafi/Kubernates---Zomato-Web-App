@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: zomato-app
+  labels:
+    project: zomato
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: zomato-config
+  namespace: default
+data:
+  APP_ENV: "production"
+  APP_PORT: "80"
+  LOG_LEVEL: "info"
